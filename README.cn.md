@@ -47,7 +47,7 @@ x install ceres-solver
 
 ## 流行度
 
-- **Star**: 4,623 · **Fork**: 1,149 · **开放 issue**: 1,109 · **贡献者**: 108
+- **Star**: 4,622 · **Fork**: 1,148 · **开放 issue**: 1,109 · **贡献者**: 108
 
 ## 累计统计
 
@@ -57,31 +57,12 @@ x install ceres-solver
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 0 | 0 | 4 | 0 | 78 |
-| last60d | 2026-10-14 | 1 | 0 | 0 | 6 | 0 | 136 |
-| 90d | 2026-09-14 | 1 | 0 | 0 | 8 | 0 | 214 |
-| last180d | 2026-06-16 | 1 | 0 | 0 | 14 | 0 | 220 |
-| 360d | 2025-12-18 | 1 | 0 | 0 | 27 | 0 | 247 |
-| last720d | 2024-12-23 | 1 | 0 | 0 | 67 | 0 | 304 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/ceres-solver) 上共有 **109** 个发行版报告此项目。**78** 个 ✅ 已是最新上游版本，**25** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `2.2.0` | ✅ latest |
-| Debian 14 | `2.2.0` | ✅ latest |
-| Debian 13 | `2.2.0` | ✅ latest |
-| Ubuntu 26.04 LTS | `2.2.0` | ✅ latest |
-| Ubuntu 24.04 LTS | `2.2.0` | ✅ latest |
-| Arch | `2.2.0` | ✅ latest |
-| Homebrew | `2.2.0` | ✅ latest |
-| Fedora rawhide | `2.2.0` | ✅ latest |
-| Nix unstable | `2.2.0` | ✅ latest |
-| Void | `2.2.0` | ✅ latest |
-| Alpine edge | `2.2.0` | ✅ latest |
-| openSUSE Tumbleweed | `2.2.0` | ✅ latest |
+| 30d | 2026-11-14 | 1 | 0 | 0 | 3 | 0 | 78 |
+| last60d | 2026-10-15 | 1 | 0 | 0 | 6 | 0 | 136 |
+| 90d | 2026-09-15 | 1 | 0 | 0 | 8 | 0 | 214 |
+| last180d | 2026-06-17 | 1 | 0 | 0 | 14 | 0 | 220 |
+| 360d | 2025-12-19 | 1 | 0 | 0 | 27 | 0 | 247 |
+| last720d | 2024-12-24 | 1 | 0 | 0 | 67 | 0 | 304 |
 
 ## 改进这些数据
 
@@ -92,4 +73,4 @@ ceres-solver 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T15:05:28Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T15:06:01Z._
