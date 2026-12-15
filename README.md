@@ -14,12 +14,12 @@ x install ceres-solver
 
 ## Code insight
 
-Total: **93,729** lines of code across **698** files in the top 5 languages.
+Total: **94,026** lines of code across **698** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 57,551 | 21,225 | 10,829 | 446 |
-| CHeader | 17,520 | 17,456 | 4,586 | 202 |
+| Cpp | 57,827 | 21,246 | 10,868 | 446 |
+| CHeader | 17,521 | 17,456 | 4,587 | 202 |
 | ReStructuredText | 10,287 | 0 | 3,245 | 25 |
 | Json | 4,506 | 0 | 0 | 3 |
 | CMake | 2,353 | 1,118 | 382 | 22 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.2.0` (2026-11-27)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-14
 
 ## Popularity
 
-- **Stars**: 4,622 · **Forks**: 1,148 · **Open issues**: 1,109 · **Contributors**: 108
+- **Stars**: 4,624 · **Forks**: 1,150 · **Open issues**: 1,109 · **Contributors**: 108
 
 ## Totals (cumulative)
 
-- **Releases**: 1 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 1074 · **Open issues**: 35 · **Commits**: 2501
+- **Releases**: 1 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 1074 · **Open issues**: 35 · **Commits**: 2514
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 0 | 0 | 3 | 0 | 78 |
-| last60d | 2026-10-15 | 1 | 0 | 0 | 6 | 0 | 136 |
-| 90d | 2026-09-15 | 1 | 0 | 0 | 8 | 0 | 214 |
-| last180d | 2026-06-17 | 1 | 0 | 0 | 14 | 0 | 220 |
-| 360d | 2025-12-19 | 1 | 0 | 0 | 27 | 0 | 247 |
-| last720d | 2024-12-24 | 1 | 0 | 0 | 67 | 0 | 304 |
+| 30d | 2026-11-15 | 1 | 0 | 0 | 3 | 0 | 91 |
+| last60d | 2026-10-16 | 1 | 0 | 0 | 6 | 0 | 149 |
+| 90d | 2026-09-16 | 1 | 0 | 0 | 8 | 0 | 227 |
+| last180d | 2026-06-18 | 1 | 0 | 0 | 14 | 0 | 233 |
+| 360d | 2025-12-20 | 1 | 0 | 0 | 27 | 0 | 260 |
+| last720d | 2024-12-25 | 1 | 0 | 0 | 67 | 0 | 317 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for ceres-solver lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:06:00Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:30:21Z._
