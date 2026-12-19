@@ -14,15 +14,15 @@ x install ceres-solver
 
 ## Code insight
 
-Total: **93,121** lines of code across **682** files in the top 5 languages.
+Total: **93,283** lines of code across **682** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 57,119 | 20,842 | 10,730 | 436 |
-| CHeader | 17,264 | 16,822 | 4,511 | 196 |
+| Cpp | 57,251 | 20,840 | 10,741 | 436 |
+| CHeader | 17,289 | 16,819 | 4,512 | 196 |
 | ReStructuredText | 10,356 | 0 | 3,264 | 25 |
 | Json | 4,506 | 0 | 0 | 3 |
-| CMake | 2,345 | 1,118 | 382 | 22 |
+| CMake | 2,350 | 1,118 | 382 | 22 |
 
 ## OpenSSF Scorecard
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,626 · **Forks**: 1,150 · **Open issues**: 1,109 · **Contributors**: 108
+- **Stars**: 4,627 · **Forks**: 1,150 · **Open issues**: 1,109 · **Contributors**: 108
 
 ## Totals (cumulative)
 
-- **Releases**: 1 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 1074 · **Open issues**: 35 · **Commits**: 2537
+- **Releases**: 1 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 1074 · **Open issues**: 35 · **Commits**: 2548
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 0 | 0 | 3 | 0 | 112 |
-| last60d | 2026-10-19 | 1 | 0 | 0 | 6 | 0 | 172 |
-| 90d | 2026-09-19 | 1 | 0 | 0 | 8 | 0 | 250 |
-| last180d | 2026-06-21 | 1 | 0 | 0 | 14 | 0 | 256 |
-| 360d | 2025-12-23 | 1 | 0 | 0 | 26 | 0 | 283 |
-| last720d | 2024-12-28 | 1 | 0 | 0 | 67 | 0 | 340 |
+| 30d | 2026-11-19 | 1 | 0 | 0 | 3 | 0 | 123 |
+| last60d | 2026-10-20 | 1 | 0 | 0 | 6 | 0 | 183 |
+| 90d | 2026-09-20 | 1 | 0 | 0 | 8 | 0 | 261 |
+| last180d | 2026-06-22 | 1 | 0 | 0 | 14 | 0 | 267 |
+| 360d | 2025-12-24 | 1 | 0 | 0 | 26 | 0 | 294 |
+| last720d | 2024-12-29 | 1 | 0 | 0 | 67 | 0 | 351 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for ceres-solver lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:13:24Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:11:57Z._
