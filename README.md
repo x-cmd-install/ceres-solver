@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,628 · **Forks**: 1,151 · **Open issues**: 1,114 · **Contributors**: 108
+- **Stars**: 4,629 · **Forks**: 1,151 · **Open issues**: 1,114 · **Contributors**: 108
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 0 | 0 | 4 | 4 | 136 |
-| last60d | 2026-10-24 | 1 | 0 | 0 | 6 | 4 | 187 |
-| 90d | 2026-09-24 | 1 | 0 | 0 | 9 | 4 | 275 |
-| last180d | 2026-06-26 | 1 | 0 | 0 | 13 | 4 | 283 |
-| 360d | 2025-12-28 | 1 | 0 | 0 | 27 | 4 | 311 |
-| last720d | 2025-01-02 | 1 | 0 | 0 | 68 | 4 | 368 |
+| 30d | 2026-11-24 | 1 | 0 | 0 | 4 | 4 | 136 |
+| last60d | 2026-10-25 | 1 | 0 | 0 | 6 | 4 | 187 |
+| 90d | 2026-09-25 | 1 | 0 | 0 | 9 | 4 | 275 |
+| last180d | 2026-06-27 | 1 | 0 | 0 | 13 | 4 | 283 |
+| 360d | 2025-12-29 | 1 | 0 | 0 | 27 | 4 | 311 |
+| last720d | 2025-01-03 | 1 | 0 | 0 | 68 | 4 | 368 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for ceres-solver lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:37:25Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:02:38Z._
