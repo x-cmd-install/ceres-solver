@@ -2,102 +2,102 @@ about:
   description: "A large scale non-linear optimization library"
   license: NOASSERTION
   homepage: https://ceres-solver.github.io/ceres-solver/
-  head: 320296a
+  head: a6ead87
   archived: false
   latestVersion: "2.2.0"
   latestRelease: "2.2.0"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:56:29Z
+  collectedAt: 2027-01-02T07:06:22Z
 timeline:
   created: 2014-01-06
-  lastCommit: 2027-01-01
+  lastCommit: 2027-01-02
   lastVersion: 2026-11-27
   lastRelease: 2026-11-27
   lastPrerelease: 
 popularity:
-  star: 4632
+  star: 4634
   watcher: 100
   fork: 1152
   release: 1
   contributor: 108
   pullRequest: 0
-  issue: 1114
+  issue: 1115
 language:
-  C++: 4839044
+  C++: 4845964
   CMake: 180271
-  Python: 48052
+  Python: 48145
   C: 24936
   Starlark: 20539
   Shell: 1470
-totalBytes: 5114312
+totalBytes: 5121325
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
     openPR: 0
     closedIssue: 4
-    openIssue: 3
-    commit: 142
+    openIssue: 4
+    commit: 148
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 1
     mergedPR: 0
     openPR: 0
     closedIssue: 7
-    openIssue: 3
-    commit: 177
+    openIssue: 4
+    commit: 183
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 1
     mergedPR: 0
     openPR: 0
     closedIssue: 10
-    openIssue: 3
-    commit: 302
+    openIssue: 4
+    commit: 308
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 1
     mergedPR: 0
     openPR: 0
     closedIssue: 13
-    openIssue: 3
-    commit: 314
+    openIssue: 4
+    commit: 320
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 1
     mergedPR: 0
     openPR: 0
     closedIssue: 28
-    openIssue: 3
-    commit: 342
+    openIssue: 4
+    commit: 348
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 1
     mergedPR: 0
     openPR: 0
     closedIssue: 69
-    openIssue: 3
-    commit: 399
+    openIssue: 4
+    commit: 405
 total:
   release: 1
   mergedPR: 0
   openPR: 0
-  closedIssue: 1076
+  closedIssue: 1077
   openIssue: 38
-  commit: 2596
+  commit: 2602
 ---
 path: /home/runner/.x-repo/github.com/ceres-solver/ceres-solver
-collectedAt: 2027-01-01T07:56:32Z
+collectedAt: 2027-01-02T07:06:26Z
 loc:
   Cpp:
-    code: 63005
-    comments: 22166
-    blanks: 11458
+    code: 63085
+    comments: 22172
+    blanks: 11464
     files: 465
   CHeader:
-    code: 17356
-    comments: 16991
+    code: 17361
+    comments: 16984
     blanks: 4523
     files: 198
   ReStructuredText:
@@ -117,8 +117,8 @@ loc:
     files: 22
   Python:
     code: 1070
-    comments: 260
-    blanks: 132
+    comments: 259
+    blanks: 131
     files: 8
   Autoconf:
     code: 273
@@ -161,9 +161,9 @@ loc:
     blanks: 38
     files: 7
 total:
-  code: 99529
-  comments: 191491
-  blanks: 19897
+  code: 99614
+  comments: 191489
+  blanks: 19902
   files: 743
 ---
 date: "2026-11-30"
